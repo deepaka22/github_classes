@@ -15,10 +15,13 @@ Cloning other github's repository to local computer
 -> open the cmd and type git clone https://github.com/deepaka22/Restart-Frontend
 -> repository will be cloned and cloned repository will be in your local computer.
 
+
 opening the cloned repository in vs code. 
 -> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code. 
 
-pushing code to your repository
+
+1st way : if repository is aldredy been created in github web, Follow these steps:
+pushing code to your repository 
 -> once rep created in github.
 -> copy the link and open cmd
 -> in cmd type git clone URL 
