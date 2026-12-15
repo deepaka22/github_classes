@@ -1,0 +1,31 @@
+1. login to github
+2. connect github to VS code
+(i). click on the source control in VS code.
+
+
+changing from C drive to D drive in cmd:
+-> cd D: 
+
+creating new repository in github website
+-> profile---repositories-- new--- create new repository. 
+
+
+Cloning other github's repository to local computer
+-> get the link of the repository you need to clone . Eg : https://github.com/deepaka22/Restart-Frontend
+-> open the cmd and type git clone https://github.com/deepaka22/Restart-Frontend
+-> repository will be cloned and cloned repository will be in your local computer.
+
+opening the cloned repository in vs code. 
+-> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code. 
+
+pushing code to your repository
+-> once rep created in github.
+-> copy the link and open cmd
+-> in cmd type git clone URL 
+-> repository will be cloned into your local computer.
+-> in cmd go to that clone repository by cd 
+-> open that repo in vs code . 
+-> click on the git icon. 
+-> stage all the changes.
+-> commit with meaning full name. 
+-> from source control pull, push - push to the repo. 
