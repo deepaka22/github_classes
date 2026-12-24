@@ -1,9 +1,4 @@
 
-
-************************
-
-
-
 1. login to github
 2. connect github to VS code
 (i). click on the source control in VS code.
@@ -175,7 +170,7 @@ codes will be pushed in your github web application, with the new branch created
 
 *******************************
  
-13. since merge cannot be professional, pull request must be requested from our branch to main branch. and when TL opens the repo, he can see the pull request, 
+13. since merge cannot be professional using git merge, pull request must be requested from our branch to main branch. and when TL opens the repo, he can see the pull request, 
     once he checks and agress, he will merge our branch to his main branch. 
 
     -> pull request from one branch to other can be done only via github web UI. 
@@ -183,8 +178,6 @@ codes will be pushed in your github web application, with the new branch created
 
 *******************************
 conflicts while merging the pull request in UI, As it cannot be resolved, we need to work on the resolution. 
-
-
 
 
 
@@ -202,7 +195,7 @@ to create an new project from your github repositories -> folder .
 ************************************************************************************************
 
 
-Ai prompts ------
+------ Ai prompts ------
 
 inserts documentation
 
@@ -218,3 +211,4 @@ Insert meaningful inline comments explaining:
 Do not modify my existing code or styling.
 Only add comments.
 
+************************************************************************************************
