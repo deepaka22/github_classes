@@ -6,8 +6,12 @@
 changing from C drive to D drive in cmd:
 -> cd D: 
 
+************************
+
 creating new repository in github website
 -> profile---repositories-- new--- create new repository. 
+
+************************
 
 
 Cloning other github's repository to local computer
@@ -15,9 +19,13 @@ Cloning other github's repository to local computer
 -> open the cmd and type git clone https://github.com/deepaka22/Restart-Frontend
 -> repository will be cloned and cloned repository will be in your local computer.
 
+************************
+
 
 opening the cloned repository in vs code. 
 -> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code. 
+
+************************
 
 
 1st way : if repository is aldredy been created in github web, Follow these steps:
@@ -28,7 +36,39 @@ pushing code to your repository
 -> repository will be cloned into your local computer.
 -> in cmd go to that clone repository by cd 
 -> open that repo in vs code . 
--> click on the git icon. 
--> stage all the changes.
--> commit with meaning full name. 
--> from source control pull, push - push to the repo. 
+-> click on the git icon in vs code. 
+-> stage all the changes + .
+-> click commit with meaning full name. 
+-> from source control pull, push - push to the github repository. 
+
+************************
+
+
+
+*************************************Netlify*********************************
+
+to create an new project from your github repositories -> folder .
+
+1. add new project.
+2. Import from github. 
+3. Project name - comes with your projectName as your website name. --> https://samplehtmlpages.netlify.app
+4.Branch to deploy - main. 
+5. if you have the files in directory into directory use base directory.
+6. click deploy and site will be live. 
+
+
+Ai prompts ------
+
+inserts documentation
+
+1. Read my entire HTML, CSS, Tailwind CSS and JavaScript code.
+
+Insert meaningful inline comments explaining:
+1. The purpose of each major section.
+2. Important HTML elements.
+3. CSS properties and their purpose.
+4. Tailwind utility classes and their purpose.
+5. JavaScript functions and logic.
+
+Do not modify my existing code or styling.
+Only add comments.
