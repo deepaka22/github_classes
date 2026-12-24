@@ -17,15 +17,15 @@ changing from C drive to D drive in cmd:
 
 *************************************git & Github*************************************
 
-Git - is an version control system, which has all our previous commits informations,
+1. Git - is an version control system, which has all our previous commits informations,
 github : hoists the git repo's in web 
         : web based git repositories hoisiting services, 
         : There are multiple web application which holds git repositories and host them.
         eg : Gitbucket, bitbucket.
 git needs to be donwloaded in your local computer, and can coninfirm by typing git in cmd.
-************************
+************************************************************************************************************************************************
 
-Git configuration : we need to configure our git in our everly local computer, and As the code creator's contribution to the code. 
+2. Git configuration : we need to configure our git in our everly local computer, and As the code creator's contribution to the code. 
 
         git config --global user.name "deepaka22"
         git config --global user.email "deepakbakyalakshmi1997@gmail.com"
@@ -36,28 +36,30 @@ Git configuration : we need to configure our git in our everly local computer, a
 
     this shows your username, and user email.
     opened a text pager (called less) to display the long list of settings to close this type c. 
-************************
-Hidden folder .git:
+************************************************************************************************************************************************
+3. Hidden folder .git:
     - .git hidden folder appears whenever we clone an repository to our local computer.
     -  its git copy folder, works as bridge between our git working folder, and github web application.
     -  the changes made in the working folder, needs to be staged, and commited to the git copy folder.
+    -  from git copy folder it pushes the code to the repo (origin) and to which branch (main).
 
-************************
-creating new repository in github website : 
+************************************************************************************************************************************************
+4. creating new repository in github website : 
 
 -> profile---repositories-- new--- create new repository. 
-************************
+************************************************************************************************************************************************
 
-Cloning other github's repository to local computer
+5. Cloning other github's repository to local computer
 -> get the link of the repository you need to clone . Eg : https://github.com/deepaka22/Restart-Frontend
 -> open the cmd and type git clone https://github.com/deepaka22/Restart-Frontend
 -> repository will be cloned and cloned repository will be in your local computer & you can see .git folder as hidden.
 -> when we clone we get cloned working folder, and git copy folder. 
-************************
 
 opening the cloned repository in vs code. 
--> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code. 
+-> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code.
+
 ************************************************************************************************************************************************
+6. cloned repository needs to be pushed to same origin :
 
 1st way : if repository is aldredy been created in github web, Follow these steps:
 pushing code to your repository 
@@ -80,21 +82,78 @@ pushing code to your repository
 -> repository will be cloned into your local computer.
 -> in cmd go to that clone repository by cd 
 -> open that repo in vs code .
--> type git add -all (codes updated will be stagged)
+-> type git add --all (codes updated will be stagged)
 -> type git commit -m "commit message" (updated codes will be commited to your local git copy folder)
 -> type git push origin main (files will be pushed to the origin - repository website - in that repo pushing the code to the main branch).
 
-
-
-
 ************************************************************************************************************************************************
-how to check history of your code file & compare what commits made / when was the commits made/ :
+7. how to check history of your code file & compare what commits made / when was the commits made/ :
 -> go to the github repo.
 -> open the file (index.html, which file youa are looking).
 -> on right side it shows as history.
 -> its telecasts whenever the codes are been commited,
 -> to check the diffrence what has been updated, 
 -> click on the last file on the commit, its shows the diffrence b/w last file and the new file.  
+************************************************************************************************************************************************
+changes made in the github repository directly in web page, and that chages does not reflect in our local computer, since the copy folder has not updated
+so we give command as 
+
+    git pull (it does not pull all the script once again, it checks for the diffrences, and if there is any modification or update happened it will pull that file or that part alone)
+    - modified code in github will be copied to our desktop working and copy folder. 
+
+************************************************************************************************************************************************
+
+8. pushing new repo created in your local computer to your github web application:
+
+-> create a new repo in github web application.
+-> git init (since the new repo was created in your local computer, git was never been initialised in your local pc, as copy folder was never been created
+                 hence we are creating an .git file in our local pc)
+-> git add . (or) git add --all (stages the modification)
+-> git commit -m "message" 
+-> git remote add origin url (since the new copy folder does not know its orgin, we are adding the origin)
+-> git branch -M main (since github default branch is master, if we create repo in our local pc, so we need to change the branch from master to main )
+-> git push origin main (codes will be pushed to main branc to the orgin we have mentioned)
+
+*****************************
+pulling repo created from github web application:
+
+git pull origin main 
+
+*******************************
+9. pushing the updated files pulled from the github web app:
+
+-> git pull origin main
+-> work on the file 
+-> git add . 
+-> git commit -m "msg:
+-> git push origin main
+
+
+************************************************************************************************************************************************
+
+10. git pull vs git clone 
+
+-> git clone : clones once again all the files from the orgin repo.
+-> git pull :  does not pull all the files, verify for the modification, and pulls only the updated files, and modified codes. 
+
+
+************************************************************************************************************************************************
+
+11. git branch :
+
+live eg : if an live web application is working, and we need to add a new feature to that existing web app. in that case, we cannot disturb the main branch, 
+ we need to pull the codes from main branch, and have that stored in our  new branch, and once our new branch has completed the feature. and all fine, 
+ we can merge our branch to the main branch. until merging and pushing the codes from sub-branch to main branch, main branch does not gets affected. 
+
+- so never push your codes directly to main branch 
+- check the branch name in your vs code before pushing.
+- once new branch is created, all the codes from main branch will remains same, and we can add new file and start working. 
+
+-> git branch (list all the branches in your repository). 
+-> git branch branchname (creates a new branch ).
+-> git checkout branchname (jumps to that branch).
+
+
 
 
 
