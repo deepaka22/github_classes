@@ -1,32 +1,63 @@
+
+
+************************
+
+
+
 1. login to github
 2. connect github to VS code
 (i). click on the source control in VS code.
 
+************************
 
 changing from C drive to D drive in cmd:
 -> cd D: 
 
 ************************
 
-creating new repository in github website
--> profile---repositories-- new--- create new repository. 
+*************************************git & Github*************************************
 
+Git - is an version control system, which has all our previous commits informations,
+github : hoists the git repo's in web 
+        : web based git repositories hoisiting services, 
+        : There are multiple web application which holds git repositories and host them.
+        eg : Gitbucket, bitbucket.
+git needs to be donwloaded in your local computer, and can coninfirm by typing git in cmd.
 ************************
 
+Git configuration : we need to configure our git in our everly local computer, and As the code creator's contribution to the code. 
+
+        git config --global user.name "deepaka22"
+        git config --global user.email "deepakbakyalakshmi1997@gmail.com"
+
+    once the configuration done, check username, and email is been configured, by checking 
+
+    git config --list
+
+    this shows your username, and user email.
+    opened a text pager (called less) to display the long list of settings to close this type c. 
+************************
+Hidden folder .git:
+    - .git hidden folder appears whenever we clone an repository to our local computer.
+    -  its git copy folder, works as bridge between our git working folder, and github web application.
+    -  the changes made in the working folder, needs to be staged, and commited to the git copy folder.
+
+************************
+creating new repository in github website : 
+
+-> profile---repositories-- new--- create new repository. 
+************************
 
 Cloning other github's repository to local computer
 -> get the link of the repository you need to clone . Eg : https://github.com/deepaka22/Restart-Frontend
 -> open the cmd and type git clone https://github.com/deepaka22/Restart-Frontend
--> repository will be cloned and cloned repository will be in your local computer.
-
+-> repository will be cloned and cloned repository will be in your local computer & you can see .git folder as hidden.
+-> when we clone we get cloned working folder, and git copy folder. 
 ************************
-
 
 opening the cloned repository in vs code. 
 -> once Repo is in local computer, it can be opened via cmd code . / via open folder in vs code. 
-
-************************
-
+************************************************************************************************************************************************
 
 1st way : if repository is aldredy been created in github web, Follow these steps:
 pushing code to your repository 
@@ -41,7 +72,29 @@ pushing code to your repository
 -> click commit with meaning full name. 
 -> from source control pull, push - push to the github repository. 
 
-************************
+************ or it can be done 
+
+-> once rep created in github.
+-> copy the link and open cmd
+-> in cmd type git clone URL 
+-> repository will be cloned into your local computer.
+-> in cmd go to that clone repository by cd 
+-> open that repo in vs code .
+-> type git add -all (codes updated will be stagged)
+-> type git commit -m "commit message" (updated codes will be commited to your local git copy folder)
+-> type git push origin main (files will be pushed to the origin - repository website - in that repo pushing the code to the main branch).
+
+
+
+
+************************************************************************************************************************************************
+how to check history of your code file & compare what commits made / when was the commits made/ :
+-> go to the github repo.
+-> open the file (index.html, which file youa are looking).
+-> on right side it shows as history.
+-> its telecasts whenever the codes are been commited,
+-> to check the diffrence what has been updated, 
+-> click on the last file on the commit, its shows the diffrence b/w last file and the new file.  
 
 
 
@@ -55,6 +108,8 @@ to create an new project from your github repositories -> folder .
 4.Branch to deploy - main. 
 5. if you have the files in directory into directory use base directory.
 6. click deploy and site will be live. 
+
+************************************************************************************************
 
 
 Ai prompts ------
@@ -72,3 +127,5 @@ Insert meaningful inline comments explaining:
 
 Do not modify my existing code or styling.
 Only add comments.
+
+************************************************************************************************
