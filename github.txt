@@ -178,7 +178,12 @@ codes will be pushed in your github web application, with the new branch created
 13. since merge cannot be professional, pull request must be requested from our branch to main branch. and when TL opens the repo, he can see the pull request, 
     once he checks and agress, he will merge our branch to his main branch. 
 
-    pull request from one branch to other can be done only via github web UI. 
+    -> pull request from one branch to other can be done only via github web UI. 
+    -> clicking on pull request in GH UI after reviewing the diffrence, and code base, merge request can be done, and once merge has been completed, we can delete the base branch. 
+
+*******************************
+conflicts while merging the pull request in UI, As it cannot be resolved, we need to work on the resolution. 
+
 
 
 
@@ -213,9 +218,3 @@ Insert meaningful inline comments explaining:
 Do not modify my existing code or styling.
 Only add comments.
 
-************************************************************************************************
-************************************************************************************************************************************************************************************************
-************************************************************************************************
-************************************************************************************************
-************************************************************************************************
-************************************************************************************************
