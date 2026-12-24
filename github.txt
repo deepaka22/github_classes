@@ -152,9 +152,14 @@ live eg : if an live web application is working, and we need to add a new featur
 -> git branch (list all the branches in your repository). 
 -> git branch branchname (creates a new branch ).
 -> git checkout branchname (jumps to that branch).
+-> once new branch is created, all the codes from main branch will remains same, and we can add new file and start working. 
+-> git add .
+-> git commit -m "message"
+-> git push origin branch name 
 
+codes will be pushed in your github web application, with the new branch created. 
 
-
+************************************************************************************************************************************************
 
 
 *************************************Netlify*********************************
