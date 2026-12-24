@@ -163,7 +163,12 @@ codes will be pushed in your github web application, with the new branch created
 -> git diff branch name ( diffrence b/w these branches )
 
 ************************************************************************************************************************************************
+12. Merging sub-branch to main branch:
 
+-> go to main branch. 
+-> git merge DVbranch. 
+-> in vs code the codes will be merged, but does not shows the changes in github web app.
+-> git push origin branchname.
 
 *************************************Netlify*********************************
 
