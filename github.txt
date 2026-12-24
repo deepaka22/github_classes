@@ -162,13 +162,26 @@ codes will be pushed in your github web application, with the new branch created
 
 -> git diff branch name ( diffrence b/w these branches )
 
-************************************************************************************************************************************************
+*******************************
+
 12. Merging sub-branch to main branch:
+    Generally used after checking our codes are ok, our TL evaluates, and merges the branch, however there is no merge request, only pull request can be done
+    to your supervisor.
 
 -> go to main branch. 
 -> git merge DVbranch. 
 -> in vs code the codes will be merged, but does not shows the changes in github web app.
 -> git push origin branchname.
+
+*******************************
+ 
+13. since merge cannot be professional, pull request must be requested from our branch to main branch. and when TL opens the repo, he can see the pull request, 
+    once he checks and agress, he will merge our branch to his main branch. 
+
+    pull request from one branch to other can be done only via github web UI. 
+
+
+
 
 *************************************Netlify*********************************
 
